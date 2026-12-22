@@ -15,6 +15,8 @@ class Lexer:
     reserved = {
         'bacot': 'SPILL',
         'spill': 'SPILL',
+        'bilang': 'SPILL',
+        'ucap': 'SPILL',
         'gas': 'GAS',
         'kalo': 'KALO',
         'kalo_kaga': 'KALO_KAGA',

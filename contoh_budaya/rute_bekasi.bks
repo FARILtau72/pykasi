@@ -1,0 +1,23 @@
+# Contoh Budaya Bekasi: Cek Rute & Estimasi Waktu dari Kalimalang
+# Konsep belajar: fungsi, parameter, percabangan kalo/kaga, balikin
+
+fungsi cek_rute(tujuan) {
+    kalo tujuan == "Tambun" {
+        balikin "Lewat Kalimalang ke timur, estimasi sekitar 30 menit.";
+    } kaga {
+        kalo tujuan == "Pondok Gede" {
+            balikin "Lewat jalur barat arah Jatiwaringin, sekitar 25 menit.";
+        } kaga {
+            kalo tujuan == "Batujaya" {
+                balikin "Menuju utara ke situs Candi Jiwa, siapin bekal perjalanan!";
+            } kaga {
+                balikin "Cek peta dulu ya, bre. Hati-hati di jalan!";
+            }
+        }
+    }
+}
+
+bilang "=== INFO RUTE BEKASI ===";
+bilang "Tambun: " tambah cek_rute("Tambun");
+bilang "Pondok Gede: " tambah cek_rute("Pondok Gede");
+bilang "Batujaya: " tambah cek_rute("Batujaya");

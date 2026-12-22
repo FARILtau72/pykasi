@@ -8,7 +8,7 @@ Semua contoh di sini dijalankan oleh interpreter Python yang ada di repository.
 
 | PyKasi | Makna | Bentuk lama yang tetap didukung |
 | --- | --- | --- |
-| `bacot` | Menampilkan nilai ke layar | `spill` |
+| `bacot` | Menampilkan nilai ke layar | `spill` (ramah sekolah: `bilang`, `ucap`) |
 | `gas` | Memberi nilai ke variabel | `gas` |
 | `danta` | Boolean benar (`True`) | `valid` |
 | `kagadanta` | Boolean salah (`False`) | `hoax` |

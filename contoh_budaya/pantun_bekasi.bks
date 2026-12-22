@@ -1,0 +1,27 @@
+# Contoh Budaya Bekasi: Pantun Otomatis Khas Anak Bekasi
+# Konsep belajar: list, fungsi, perulangan puterin, alias ramah sekolah (ucap)
+
+sampiran_1 gas [
+    "Ke Kalimalang beli kue rangi,",
+    "Jalan pagi ke alun-alun Bekasi,",
+    "Minum hangatnya si bir pletok,"
+];
+
+isi_1 gas [
+    "Ayo belajar coding sejak dini!",
+    "Biar budaya tetap lestari!",
+    "Logika jalan, masa depan mantok!"
+];
+
+fungsi buat_pantun(baris_sampiran, baris_isi) {
+    balikin baris_sampiran tambah " -> " tambah baris_isi;
+}
+
+duit i gas 0;
+duit total_pantun gas panjang(sampiran_1);
+ucap "=== PANTUN BEKASI ===";
+puterin i < total_pantun {
+    ucap buat_pantun(sampiran_1[i], isi_1[i]);
+    i gas i tambah 1;
+}
+ucap "Pake PyKasi, coding jadi mudah!";

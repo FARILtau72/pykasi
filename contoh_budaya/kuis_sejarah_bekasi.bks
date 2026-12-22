@@ -1,0 +1,41 @@
+# Contoh Budaya Bekasi: Kuis Sejarah Bekasi
+# Konsep belajar: boolean (danta/kagadanta), fungsi, penghitung skor
+
+fungsi cek_jawaban(soal, jawaban_user, kunci) {
+    bilang "Soal: " tambah soal;
+    kalo jawaban_user == kunci {
+        bilang "  -> Danta! Jawaban benar.";
+        balikin 1;
+    } kaga {
+        bilang "  -> Kagadanta! Kunci jawaban: " tambah kunci;
+        balikin 0;
+    }
+}
+
+duit skor gas 0;
+bilang "=== KUIS SEJARAH BEKASI ===";
+
+skor gas skor tambah cek_jawaban(
+    "Apa julukan kota Bekasi karena semangat perjuangannya?",
+    "Kota Patriot",
+    "Kota Patriot"
+);
+
+skor gas skor tambah cek_jawaban(
+    "Apa nama makanan khas Bekasi berkuah hitam dari ikan gabus?",
+    "Gabus Pucung",
+    "Gabus Pucung"
+);
+
+skor gas skor tambah cek_jawaban(
+    "Di mana letak kompleks percandian kuno Candi Jiwa?",
+    "Tambun",
+    "Batujaya"
+);
+
+bilang "Skor akhir: " tambah bentuk(skor) tambah " / 3";
+kalo skor >= 2 {
+    bilang "Mantap! Kamu kenal banget sama Bekasi.";
+} kaga {
+    bilang "Yuk kenalan lagi sama sejarah Bekasi!";
+}

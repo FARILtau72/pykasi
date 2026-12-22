@@ -189,6 +189,22 @@ class BekasiSyntaxTests(unittest.TestCase):
             with self.subTest(snippet=name):
                 self.output(source)
 
+    def test_school_friendly_print_aliases(self):
+        self.assertEqual(self.output('''
+            bilang "Halo Bekasi!";
+            ucap "Belajar coding yuk!";
+            bacot "Gas!";
+        '''), 'Halo Bekasi!\nBelajar coding yuk!\nGas!\n')
+
+    def test_cultural_examples_execute(self):
+        cultural_dir = ROOT / 'contoh_budaya'
+        scripts = sorted(cultural_dir.glob('*.bks'))
+        self.assertGreaterEqual(len(scripts), 4)
+        for script in scripts:
+            with self.subTest(script=script.name):
+                out = self.output(script.read_text(encoding='utf-8'))
+                self.assertTrue(out.strip())
+
 
 if __name__ == '__main__':
     unittest.main()

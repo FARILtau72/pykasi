@@ -1,0 +1,27 @@
+# Contoh Budaya Bekasi: Warung Kuliner Khas Bekasi
+# Konsep belajar: variabel (omongan, duit), dictionary, aritmatika, kondisi (kalo/kaga)
+
+omongan pembeli gas "Raka";
+duit uang_saku gas 50000;
+
+menu gas {
+    "Gabus Pucung": 28000,
+    "Bir Pletok": 10000,
+    "Kue Rangi": 8000
+};
+
+bacot "=== WARUNG BEKASI ===";
+bacot "Pembeli: " tambah pembeli;
+bacot "Uang saku: Rp" tambah bentuk(uang_saku);
+
+duit total gas menu["Gabus Pucung"] tambah menu["Bir Pletok"] tambah menu["Kue Rangi"];
+bacot "Total belanja: Rp" tambah bentuk(total);
+
+kalo uang_saku >= total {
+    duit kembalian gas uang_saku kurang total;
+    bacot "Danta! Cukup buat makan kenyang.";
+    bacot "Kembalian: Rp" tambah bentuk(kembalian);
+} kaga {
+    duit kurangnya gas total kurang uang_saku;
+    bacot "Uang kurang Rp" tambah bentuk(kurangnya) tambah ", patungan dulu bre!";
+}

@@ -101,6 +101,14 @@ Contoh yang tersedia:
 | `kalkulator.bks` | Aritmatika |
 | `python_libs.bks` | Import library Python yang diizinkan |
 | `flask_demo.bks` | Integrasi Flask lokal |
+| `contoh_budaya/kuliner_bekasi.bks` | Simulasi Warung Gabus Pucung, Bir Pletok, Kue Rangi |
+| `contoh_budaya/rute_bekasi.bks` | Info rute Kalimalang, Tambun, Pondok Gede, Batujaya |
+| `contoh_budaya/pantun_bekasi.bks` | Pantun otomatis khas Bekasi (pakai alias `ucap`) |
+| `contoh_budaya/kuis_sejarah_bekasi.bks` | Kuis sejarah Bekasi (pakai alias `bilang`) |
+
+Untuk guru, sekolah, dan pembelajaran anak-anak, tersedia panduan 5 pertemuan di
+[docs/kurikulum.md](docs/kurikulum.md) serta alias ramah sekolah **`bilang`** dan
+**`ucap`** yang setara dengan `bacot`.
 
 ## Sintaks cepat
 
